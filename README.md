@@ -8,3 +8,32 @@ I work primarily with **JavaScript, React.js, Node.js, Express.js, MongoDB, and 
 - 🌱 Currently strengthening my skills in **Next.js, PostgreSQL, and modern web development**
 - 🚀 Building full-stack and AI-integrated applications
 - 💼 Open to **entry-level Software Developer opportunities**
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python" />
+</p>
+
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,redux" />
+</p>
+
+### Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase" />
+</p>
+
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,aws" />
+</p>
