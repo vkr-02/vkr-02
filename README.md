@@ -11,31 +11,10 @@ I work primarily with **JavaScript, React.js, Node.js, Express.js, MongoDB, and 
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
 
-### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python" />
-</p>
-
-### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,redux" />
-</p>
-
-### Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase" />
-</p>
-
-### Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,aws" />
+  <img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,postgres,nextjs,git" />
 </p>
 
 ---
