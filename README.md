@@ -1,4 +1,4 @@
-# Hi, I'm Vaibhavi K R 👋
+# Hi, I'm Vaibhavi 👋
 
 I'm a recent **MCA graduate and Software Developer** focused on building practical, user-focused web applications.
 
