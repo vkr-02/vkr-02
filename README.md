@@ -1,6 +1,6 @@
 # Hi, I'm Vaibhavi 👋
 
-I'm a recent **MCA graduate and Software Developer** focused on building practical, user-focused web applications.
+I'm a Software Developer focused on building practical, user-focused web applications.
 
 I work primarily with **JavaScript, React.js, Node.js, Express.js, MongoDB, and PostgreSQL**, with hands-on experience in full-stack development, REST APIs, authentication, role-based access control, database integration, and third-party API integrations.
 
